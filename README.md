@@ -166,8 +166,8 @@ OPENAI_API_KEY=your_key
 
 **Atharva Sawant**
 
-* GitHub: https://github.com/savantatharva149-ai
-* LinkedIn: https://www.linkedin.com/in/atharva-sawant-05b86432a/
+* GitHub: https://github.com/atharva14i03i2006
+* LinkedIn: [https://www.linkedin.com/in/atharva-sawant-05b86432a/](https://www.linkedin.com/in/atharva-sawant-958915377/?skipRedirect=true)
 
 ---
 
