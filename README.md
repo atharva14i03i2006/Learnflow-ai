@@ -73,7 +73,8 @@ LearnFlow AI is a full-stack platform that bridges the gap between students and 
 
 ### 🔹 Student Dashboard
 
-![Student Dashboard](./screenshots/student-dashboard.png)
+<img width="1275" height="623" alt="image" src="https://github.com/user-attachments/assets/61647642-07c1-44c4-8f54-00ba99e149f3" />
+
 
 ### 🔹 AI Chatbot
 
